@@ -94,3 +94,4 @@ h1{font:700 34px var(--serif)} h2{font:600 21px var(--serif);margin:26px 0 12px}
 .set output{display:inline-block;min-width:58px;text-align:center}
 .set input[type=range]{width:55%;accent-color:#fbbc04} .set input[type=checkbox]{width:24px;height:24px;accent-color:#fbbc04}
 #bottom input[type=range],#bright input{width:100%;flex:1}
+#mini{display:none} .pv{bottom:6px} #pdf{inset:0}
