@@ -26,12 +26,15 @@
     <div id="measure" class="pv"><div class="content"></div></div>
     <div id="pdf"></div>
     <div id="mini"></div>
+    <div id="ribbon"></div>
   </div>
   <header id="top" hidden>
     <div class="icons">
       <button id="back" aria-label="Retour"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><i></i>
       <button id="find" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg></button>
-      <button id="toc" aria-label="Chapitres"><svg viewBox="0 0 24 24"><path d="M3 6h13M3 12h13M3 18h13M20 6h1M20 12h1M20 18h1"/></svg></button>
+      <button id="mark" aria-label="Marque-page"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+      <button id="toc" aria-label="Sommaire"><svg viewBox="0 0 24 24"><path d="M3 6h13M3 12h13M3 18h13M20 6h1M20 12h1M20 18h1"/></svg></button>
+      <button id="tts" aria-label="Lecture à voix haute"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
       <button id="full" aria-label="Plein écran"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
       <button id="opts" aria-label="Réglages"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M10 3h4l.6 2.6 2.3 1.3 2.5-.8 2 3.5-1.9 1.8v2.6l1.9 1.8-2 3.5-2.5-.8-2.3 1.3L14 21h-4l-.6-2.6-2.3-1.3-2.5.8-2-3.5 1.9-1.8v-2.6L2.6 8.2l2-3.5 2.5.8 2.3-1.3z"/></svg></button>
       <button id="about" aria-label="Aperçu"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></svg></button>
@@ -45,9 +48,13 @@
     <input id="slider" type="range" min="1" max="1" value="1" aria-label="Progression">
   </footer>
   <div id="shade"></div>
+  <div id="hlbar" hidden><button data-c="y" class="dot" aria-label="Jaune"></button><button data-c="p" class="dot" aria-label="Rose"></button><button data-c="b" class="dot" aria-label="Bleu"></button><button data-c="g" class="dot" aria-label="Vert"></button><button id="hlnote">📝 Note</button><button id="hlcopy">Copier</button><button id="hlclose" aria-label="Fermer">✕</button></div>
+  <div id="ttsbar" hidden><button id="ttsplay" aria-label="Pause">⏸</button><button id="ttsstop" aria-label="Arrêter">⏹</button></div>
 </section>
+<div id="toast" hidden></div>
 <div id="sheet" hidden><div id="panel"></div></div>
 <input id="file" type="file" multiple accept=".epub,.pdf,application/epub+zip,application/pdf" hidden>
+<input id="restore" type="file" accept=".json,application/json" hidden>
 <script src="jszip.min.js"></script>
 <script type="module" src="app.js"></script>
 </body>
